@@ -7,9 +7,54 @@
     "rss": "https://fintech-andamiro.tistory.com/rss",
     "sitemap": "https://fintech-andamiro.tistory.com/sitemap.xml"
   },
-  "count": 92,
-  "latest": "2026-12-30T09:54:13+09:00",
+  "count": 94,
+  "latest": "2026-12-30T12:41:40+09:00",
   "posts": [
+    {
+      "post_id": "94",
+      "title": "KRX 금 실물로 찾으면 VAT 10% 붙습니다 — 장내 매도와 비용 비교",
+      "url": "https://fintech-andamiro.tistory.com/94",
+      "published": "2026-12-30T12:41:40+09:00",
+      "date": "2026-12-30",
+      "modified": "2026-12-30T12:41:40+09:00",
+      "category": "주식·ETF·경제",
+      "summary": "KRX금시장에서 금을 장내 매도하면 부가가치세가 면제되지만, 실물로 찾으면 평균단가×수량의 10% VAT와 예탁결제원·증권사 수수료가 붙습니다. 17만원/g 가상 예시 100g이면 170만원. 2026.12.30 KRX 기준.",
+      "tags": [
+        "krx금시장",
+        "골드바100g",
+        "금시장계좌",
+        "금시장장내매도",
+        "금실물VAT",
+        "금실물인출",
+        "금인출수수료",
+        "금투자부가가치세"
+      ],
+      "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FcQ8VzG%2FdJMcabfDQjO%2FAAAAAAAAAAAAAAAAAAAAAKwnBkQAw0Mx-tzRrT9TzixdGvmH_FQrcvMRA02jXUHf%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DWd5dMPB90qndYTe6MBSNNQMHwU0%253D",
+      "thumbnail_expires": "2026-12-31T23:59:59+09:00"
+    },
+    {
+      "post_id": "93",
+      "title": "퇴직금계산기 퇴직일은 마지막 근무 다음날 — 12월 31일 퇴사 예시",
+      "url": "https://fintech-andamiro.tistory.com/93",
+      "published": "2026-12-30T12:09:36+09:00",
+      "date": "2026-12-30",
+      "modified": "2026-12-30T12:09:36+09:00",
+      "category": "세금·지원금·정책",
+      "summary": "퇴직금계산기의 퇴직일에는 마지막 근무일이 아니라 그다음 날을 넣습니다. 12월 31일까지 일했다면 퇴직일은 2027년 1월 1일입니다. 평균임금보다 1일 통상임금이 높으면 통상임금 기준으로 계산됩니다.",
+      "tags": [
+        "12월31일퇴사",
+        "고용노동부퇴직금계산기",
+        "통상임금",
+        "퇴직금계산",
+        "퇴직금계산기",
+        "퇴직금계산법",
+        "퇴직금지급기한",
+        "퇴직일",
+        "평균임금"
+      ],
+      "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FbA54St%2FdJMcaifahE3%2FAAAAAAAAAAAAAAAAAAAAABbFuhSCZxnDlDmxdEIvm9TYlw6bXhFJB0KPCkrN4Leq%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DExzPJfsDBQzFCW4FsWDPyyiVZtc%253D",
+      "thumbnail_expires": "2026-12-31T23:59:59+09:00"
+    },
     {
       "post_id": "92",
       "title": "고용24 고용보험 가입, 2027년 월 80만원 기준 N잡러도 적용",
