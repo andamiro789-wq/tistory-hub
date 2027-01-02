@@ -7,9 +7,141 @@
     "rss": "https://fintech-andamiro.tistory.com/rss",
     "sitemap": "https://fintech-andamiro.tistory.com/sitemap.xml"
   },
-  "count": 108,
-  "latest": "2027-01-01T22:00:10+09:00",
+  "count": 114,
+  "latest": "2027-01-02T11:52:52+09:00",
   "posts": [
+    {
+      "post_id": "114",
+      "title": "연봉 5천만·8천5백만 원이면 소득세 얼마나 달라질까, 과표구간 물가연동 추진안",
+      "url": "https://fintech-andamiro.tistory.com/114",
+      "published": "2027-01-02T11:52:52+09:00",
+      "date": "2027-01-02",
+      "modified": "2027-01-02T11:52:52+09:00",
+      "category": "세금·지원금·정책",
+      "summary": "정부가 2026년 12월 29일 내놓은 소득세 과표구간 물가연동안은 아직 국회를 거치지 않은 추진안입니다. 통과하면 총급여 5,000만 원 직장인은 연 약 10만 원을 덜 수 있습니다.",
+      "tags": [
+        "과세표준",
+        "과표구간",
+        "물가연동",
+        "소득세",
+        "소득세 개편",
+        "식대 비과세",
+        "연말정산",
+        "월급명세서"
+      ],
+      "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2Fcex0iW%2FdJMcabfE4B2%2FAAAAAAAAAAAAAAAAAAAAAOZvPI3D57GgPqCTu5tY5xJJLKk-7tADeQk6RwrAmWd9%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1801407599%26allow_ip%3D%26allow_referer%3D%26signature%3D23klo1dPc%252BAqK10vcvUJ%252FeqPn%252F8%253D",
+      "thumbnail_expires": "2027-01-31T23:59:59+09:00"
+    },
+    {
+      "post_id": "113",
+      "title": "금 한 돈 가격 차이, 실물·골드뱅킹·금 ETF 100만 원 비교",
+      "url": "https://fintech-andamiro.tistory.com/113",
+      "published": "2027-01-02T11:48:44+09:00",
+      "date": "2027-01-02",
+      "modified": "2027-01-02T11:48:44+09:00",
+      "category": "생활금융·절약·보험",
+      "summary": "100만 원으로 금을 살 때 실제로 빠지는 돈은 얼마일까요? 금은방 실물은 부가가치세 10% 약 90,909원, 골드뱅킹은 왕복 약 19,802원, 금 ETF는 연 0.300%(100만 원에 3,000원)입니다.",
+      "tags": [
+        "KODEX 금액티브",
+        "골드뱅킹",
+        "금 ETF",
+        "금 투자",
+        "금 한 돈",
+        "금 한돈 무게",
+        "금시세",
+        "부가가치세"
+      ],
+      "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FT9si6%2FdJMcab71L2b%2FAAAAAAAAAAAAAAAAAAAAAPHW-YZNf3JzRQ7iC45Q7w2hPzi0vmS6DH7E1J99apyK%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1801407599%26allow_ip%3D%26allow_referer%3D%26signature%3DNhGTKUGjOV%252FThwgzWBu7oGmevP4%253D",
+      "thumbnail_expires": "2027-01-31T23:59:59+09:00"
+    },
+    {
+      "post_id": "112",
+      "title": "나스닥100과 나스닥 종합 차이, 국내 ETF와 QQQ 세금 비교",
+      "url": "https://fintech-andamiro.tistory.com/112",
+      "published": "2027-01-02T11:45:01+09:00",
+      "date": "2027-01-02",
+      "modified": "2027-01-02T11:45:01+09:00",
+      "category": "주식·ETF·경제",
+      "summary": "나스닥 종합은 금융주까지 담은 전체 시장이고, 나스닥100은 금융주를 뺀 100개 대형기업입니다. 차익이 연 833만 원을 넘으면 국내 상장 ETF가, 그 아래면 미국 직접투자가 세후 유리하게 계산됩니다.",
+      "tags": [
+        "qqq",
+        "QQQM",
+        "나스닥 ETF",
+        "나스닥 종합",
+        "나스닥100",
+        "미국 주식 세금",
+        "양도소득세",
+        "해외 ETF 세금"
+      ],
+      "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2Fbw8tr2%2FdJMcai62TxA%2FAAAAAAAAAAAAAAAAAAAAALIUPjEgoQG2EAsrNhNQkwgcGOvpNUJfEWUhRIBOmdvP%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1801407599%26allow_ip%3D%26allow_referer%3D%26signature%3DOuLTLdPuNSEnVU2tONtIl3aEQLM%253D",
+      "thumbnail_expires": "2027-01-31T23:59:59+09:00"
+    },
+    {
+      "post_id": "111",
+      "title": "국민연금 조기·연기 수령 손익분기점, 소득 있으면 얼마나 줄어드나",
+      "url": "https://fintech-andamiro.tistory.com/111",
+      "published": "2027-01-02T11:41:12+09:00",
+      "date": "2027-01-02",
+      "modified": "2027-01-02T11:41:12+09:00",
+      "category": "세금·지원금·정책",
+      "summary": "국민연금을 5년 앞당겨 받으면 매달 30%가 줄고, 5년 늦추면 36%가 늘어납니다. 월 100만 원을 기준으로 손익분기점은 조기 수령 76세 8개월, 연기 수령 83세 11개월입니다.",
+      "tags": [
+        "A값",
+        "국민연금",
+        "국민연금 감액",
+        "국민연금 손익분기",
+        "국민연금 예상연금액",
+        "소득활동 감액",
+        "연기연금",
+        "조기연금"
+      ],
+      "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FRgNdp%2FdJMcacF1CQz%2FAAAAAAAAAAAAAAAAAAAAAIpXaKX1016w5ZG0pGb5axp1hBEnlZGUvmlRAQ81BtzG%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1801407599%26allow_ip%3D%26allow_referer%3D%26signature%3DPDrm5UHX66OqvBJ6p35KQoCu7Og%253D",
+      "thumbnail_expires": "2027-01-31T23:59:59+09:00"
+    },
+    {
+      "post_id": "110",
+      "title": "청약홈 가점 84점 계산, 배우자 통장 합산과 부적격 예방",
+      "url": "https://fintech-andamiro.tistory.com/110",
+      "published": "2027-01-02T11:37:07+09:00",
+      "date": "2027-01-02",
+      "modified": "2027-01-02T11:37:07+09:00",
+      "category": "부동산·청약·대출",
+      "summary": "청약홈 가점 만점은 무주택 32점, 부양가족 35점, 통장 17점을 합한 84점입니다. 2024년 3월부터 배우자 통장 가입기간의 50%를 최대 3점까지 합산하되, 통장 항목은 17점을 넘길 수 없습니다.",
+      "tags": [
+        "가점 84점",
+        "배우자 청약통장",
+        "부부 동시당첨",
+        "청약 가점",
+        "청약 가점 계산기",
+        "청약 부적격",
+        "청약제한사항",
+        "청약홈"
+      ],
+      "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FbQVQrt%2FdJMcacZ9Kjd%2FAAAAAAAAAAAAAAAAAAAAACUICKDOJGliU9cKw5PKz6O2bsZ2GBnsGexR8gcaZot7%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1801407599%26allow_ip%3D%26allow_referer%3D%26signature%3DQGStakNbCkHv2MoJC6k809jqx0Q%253D",
+      "thumbnail_expires": "2027-01-31T23:59:59+09:00"
+    },
+    {
+      "post_id": "109",
+      "title": "S&P500 편입 기준과 ISA·IRP 적립 시 세금 차이",
+      "url": "https://fintech-andamiro.tistory.com/109",
+      "published": "2027-01-02T11:26:25+09:00",
+      "date": "2027-01-02",
+      "modified": "2027-01-02T12:07:12+09:00",
+      "category": "주식·ETF·경제",
+      "summary": "S&P500 신규 편입은 5가지 심사, 시총 기준은 분기 검토입니다. ISA 일반형 이익 300만 원은 200만 원 비과세, 100만 원만 9% 과세됩니다. IRP 1,000만 원의 위험자산은 700만 원까지입니다.",
+      "tags": [
+        "IRP 위험자산",
+        "isa irp 차이",
+        "isa 비과세",
+        "S&P500",
+        "S&P500 편입 기준",
+        "연금계좌 세금",
+        "외국납부세액공제",
+        "해외 ETF 세금"
+      ],
+      "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FKIRr7%2FdJMb9995QCf%2FAAAAAAAAAAAAAAAAAAAAAMYgr_dhGJCOSeLarYWNEgGj9VpBuaZxogpQYatssQa4%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1801407599%26allow_ip%3D%26allow_referer%3D%26signature%3DzZmjAGSS%252BJfhl4h7VNdME9Da%252BNI%253D",
+      "thumbnail_expires": "2027-01-31T23:59:59+09:00"
+    },
     {
       "post_id": "108",
       "title": "마키 AI 활용법, 가족 생일 준비부터 장보기와 전화 문의까지",
